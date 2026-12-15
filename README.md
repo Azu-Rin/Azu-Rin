@@ -1,6 +1,6 @@
 .𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖ ✦ ‧₊˚ ⋅.𖥔 ݁ ˖.𖥔 ݁ .𖥔 ݁ ˖ ✦ ‧₊˚
 <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/8a6e7f9c-2e88-4be0-9275-c6a63e766b40" />
-<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/9a955bc2-022e-4917-8394-5c928fba79f4" />
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/b209f2c2-97fc-47fd-a682-81c0bfdd2549" />
 <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/4e603486-ea09-4e57-828a-faa6fa84f087" />
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qjvouprg5wytem62y4oedifsvu&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=false&profanity=false&bar_color=6D22A3&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
